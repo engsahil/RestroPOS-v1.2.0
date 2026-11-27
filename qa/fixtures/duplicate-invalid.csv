@@ -1,0 +1,3 @@
+Receipt No,Sale Date,Grand Total
+OLD-001,2026-11-26T12:30:00Z,250
+BAD-001,not-a-date,abc

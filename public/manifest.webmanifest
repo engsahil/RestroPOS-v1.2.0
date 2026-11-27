@@ -1,0 +1,16 @@
+{
+  "name": "RestroPOS",
+  "short_name": "RestroPOS",
+  "description": "Local-first restaurant point of sale and management",
+  "version": "1.2.0",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f8f8fa",
+  "theme_color": "#ff7200",
+  "orientation": "any",
+  "icons": [
+    { "src": "/assets/restropos-icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "/assets/restropos-icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

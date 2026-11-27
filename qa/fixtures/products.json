@@ -1,0 +1,14 @@
+{
+  "products": [
+    {
+      "name": "Imported Ginger Ale",
+      "sku": "JSON-GINGER-ALE",
+      "price": 185.5,
+      "cost": 90,
+      "category": "Beverages",
+      "variants": [
+        { "name": "Bottle", "sku": "JSON-GINGER-500", "sellingPrice": 185.5, "costPrice": 90, "available": true }
+      ]
+    }
+  ]
+}
